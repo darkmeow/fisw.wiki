@@ -13,10 +13,10 @@
 1. Home:
 
 2. Items:
-   : Agregar Item
-   : Buscar Items
+	: Agregar Item
+	: Buscar Items
 
 3. Préstamos:
-   : Generar un Préstamo:
-   : Devolución:
-   : Historial:
+   	: Generar un Préstamo:
+   	: Devolución:
+   	: Historial:
