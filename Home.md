@@ -1,1 +1,6 @@
-Welcome to the fisw wiki!
+Sistema de Inventario WCG
+=========================
+
+[Secciones](secciones)
+
+
